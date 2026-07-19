@@ -1,0 +1,56 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+.env.backup
+
+# Python
+venv/
+backend/venv/
+backend/.venv/
+.venv/
+__pycache__/
+*.pyc
+*.py[cod]
+*.pyd
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+raksha_shield.db
+
+# Logs & Temporary files
+logs/
+backend/logs/
+*.log
+
+# Uploads & Generated files
+uploads/
+backend/uploads/
+backend/scratch/
+backend/excel_storage/*.xlsx
+backend/models/*.pt
+backend/models/*.pth
+
+# IDEs & Editor
+.idea/
+.vscode/
+*.suo
+*.user
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+.npm/
+node-portable/
+
+# Alembic
+alembic/versions/__pycache__/
